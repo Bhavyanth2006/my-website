@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CipherPad | Encrypt & Decrypt</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>CipherPad</h1>
+      <p>Encrypt & decrypt your text with a secret key.</p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <label for="inputText">Enter your text</label>
+        <textarea id="inputText" placeholder="Type or paste your message..."></textarea>
+      </section>
+
+      <section class="controls">
+        <div class="key-group">
+          <label for="secretKey">Secret key</label>
+          <input
+            type="password"
+            id="secretKey"
+            placeholder="e.g. myKey123"
+          />
+        </div>
+
+        <div class="buttons">
+          <button id="encryptBtn">Encrypt</button>
+          <button id="decryptBtn" class="secondary">Decrypt</button>
+          <button id="clearBtn" class="ghost">Clear</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <label for="outputText">Result</label>
+        <textarea id="outputText" readonly placeholder="Encrypted / decrypted text will appear here..."></textarea>
+        <button id="copyBtn" class="copy-btn">Copy to Clipboard</button>
+        <p id="statusMsg" class="status"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 CipherPad. All rights reserved.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
